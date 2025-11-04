@@ -1,0 +1,12 @@
+nav{
+    margin-bottom: 1rem;
+
+    a{
+        padding: 3px;
+        cursor: pointer;
+
+        &:active{
+            font-weight: bold;
+        }
+    }
+}
